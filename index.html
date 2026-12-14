@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>오렌토(ORENTO) 테스트 영상 & 썸네일 전달</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", sans-serif; background: #0b1120; color: #f8fafc; padding: 20px 16px 48px; }
+    .wrap { max-width: 520px; margin: 0 auto; }
+    .hdr { background: linear-gradient(135deg, #0055ff, #1d4ed8); border-radius: 20px; padding: 20px; margin-bottom: 20px; }
+    .hdr h1 { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
+    .hdr p { font-size: 13px; color: #dbeafe; line-height: 1.5; }
+    .card { background: #161f33; border: 1px solid #26334d; border-radius: 20px; padding: 16px; margin-bottom: 20px; }
+    .badge { display: inline-block; background: #0055ff; color: #fff; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
+    .badge.green { background: #059669; }
+    h2 { font-size: 17px; font-weight: 700; margin-bottom: 12px; }
+    video, img { width: 100%; border-radius: 14px; background: #000; display: block; margin-bottom: 12px; }
+    .btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    a.btn { display: block; text-align: center; text-decoration: none; padding: 12px 10px; border-radius: 12px; font-size: 14px; font-weight: 700; }
+    a.primary { background: #0055ff; color: #fff; }
+    a.sec { background: #26334d; color: #e2e8f0; }
+    .thumb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+    .thumb-grid div { font-size: 12px; color: #94a3b8; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hdr">
+      <h1>오렌토(ORENTO) 영상 최종 시안</h1>
+      <p>모바일/카톡에서 바로 재생 및 원본 다운로드가 가능합니다.<br />고정댓글용 앱 링크: <b>https://orento20.web.app</b></p>
+    </div>
+
+    <div class="card">
+      <span class="badge">시안 1 · 반전 드라마형 (추천)</span>
+      <h2>대형 캐노피·행사 장비 → 오렌토 한방 해결</h2>
+      <video controls playsinline preload="metadata" poster="thumb_v1.jpg">
+        <source src="orento_v1_twist.mp4" type="video/mp4" />
+      </video>
+      <div class="btns">
+        <a class="btn primary" href="orento_v1_twist.mp4" download="오렌토_반전형_1080x1920.mp4">영상 저장</a>
+        <a class="btn sec" href="thumb_v1.jpg" download="오렌토_썸네일_반전형.jpg">썸네일 저장</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="badge green">시안 2 · 좌우 동시 분할 비교형</span>
+      <h2>전화 10통(47분) VS 오렌토(1분 컷)</h2>
+      <video controls playsinline preload="metadata" poster="thumb_v2.jpg">
+        <source src="orento_v2_split.mp4" type="video/mp4" />
+      </video>
+      <div class="btns">
+        <a class="btn primary" href="orento_v2_split.mp4" download="오렌토_좌우동시분할_1080x1920.mp4">영상 저장</a>
+        <a class="btn sec" href="thumb_v2.jpg" download="오렌토_썸네일_좌우분할.jpg">썸네일 저장</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>썸네일 미리보기</h2>
+      <div class="thumb-grid">
+        <div><img src="thumb_v1.jpg" alt="반전형 썸네일" />반전형 마지막 컷</div>
+        <div><img src="thumb_v2.jpg" alt="좌우분할 썸네일" />좌우분할 썸네일</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
